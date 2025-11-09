@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waffle Bushwick Paruta Noirot</title>
+  <link href="css/style.css" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --light: hsl(200deg, 5%, 98%);
+      --dark: hsl(240deg, 10%, 10%);
+      background: light-dark(var(--light), var(--dark));
+      color: light-dark(var(--dark), var(--light));
+    }
+
+    body {
+      margin: 0 auto;
+      padding: 1rem;
+      max-width: 80rem;
+      width: max-content;
+      font-family: sans-serif;
+    }
+
+    img {
+      display: block;
+      max-width: 400px;
+      max-height: 80dvh;
+      --c: 10px;
+      border: solid calc(var(--c) / 2) darkolivegreen;
+      clip-path: shape(from var(--c) 0%,
+          line to calc(100% - var(--c)) 0%,
+          line to 100% var(--c),
+          line to 100% calc(100% - var(--c)),
+          line to calc(100% - var(--c)) 100%,
+          line to var(--c) 100%,
+          line to 0% calc(100% - var(--c)),
+          line to 0% var(--c),
+          close);
+    }
+  </style>
+</head>
+
+<body>
+  <img alt="a good dog, specifically a goldendoodle named Waffle" src="/assets/waffle-bushwick-paruta-noirot.jpg" />
+  <h1>Waffle Buswick Paruta Noirot</h1>
+  <p>
+    This is the website for the dog of <a href="https://franknoirot.co">Frank Noirot</a> and Maggie Paruta.
+  </p>
+  <p>
+    His birthday is <time datetime="2024-08-17">August 24, 2024</time>.
+  </p>
+  <p>
+    He likes the dog park, his blue ball, and belly rubs.
+  </p>
+  <p>
+    He hopes you have a nice day 🧇❤️.
+  </p>
+</body>
+
+</html>
